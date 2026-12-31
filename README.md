@@ -8,4 +8,16 @@ Memasuki tahun 2027, aku tidak berharap semuanya selalu berjalan sempurna. Aku h
 Semoga tahun ini membawa lebih banyak alasan untuk tersenyum, mimpi yang perlahan menjadi nyata, serta kenangan indah yang bisa kita ceritakan lagi suatu hari nanti.
 
 Kalau nanti ada hari yang terasa berat, semoga kita ingat bahwa kita tidak harus menghadapi semuanya sendirian. Terima kasih sudah hadir. Let's make another beautiful chapter together.
+
 With all my love, someone who loves you ♡
+
+images/
+foto 1.jpg
+foto 2.jpg
+foto 3.jpg
+
+videos/
+kenangan.mp4
+
+music/
+lagu.mpe
